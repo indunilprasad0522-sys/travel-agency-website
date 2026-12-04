@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-jakarta: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jakarta);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
+
+/* Selection */
+::selection {
+  @apply bg-emerald-200 text-emerald-900;
+}
+
+/* React Day Picker Overrides */
+.rdp {
+  --rdp-cell-size: 42px;
+  --rdp-accent-color: #10b981;
+  --rdp-background-color: #ecfdf5;
+  margin: 0;
+}
+
+.rdp-day_booked {
+  background-color: #fee2e2 !important;
+  color: #ef4444 !important;
+  text-decoration: line-through;
+  font-weight: bold;
+}
+
